@@ -1,0 +1,4 @@
+build/
+w64devkit/
+results.txt
+*.exe
